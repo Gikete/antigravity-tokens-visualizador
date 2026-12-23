@@ -1,0 +1,364 @@
+/* Antigravity Tokens — Minimalist Antigravity-Styled Panel Extension */
+
+.agy-panel-box {
+    spacing: 6px;
+    padding: 2px 9px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.agy-panel-box-warn {
+    background-color: rgba(245, 166, 35, 0.14);
+    border: 1px solid rgba(245, 166, 35, 0.42);
+}
+
+.agy-panel-box-crit {
+    background-color: rgba(255, 92, 92, 0.16);
+    border: 1px solid rgba(255, 92, 92, 0.48);
+}
+
+.agy-panel-icon {
+    icon-size: 14px;
+}
+
+.agy-panel-label {
+    font-size: 12px;
+    font-weight: 600;
+    font-feature-settings: "tnum";
+    letter-spacing: 0.1px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.agy-panel-label-warn {
+    color: #f5a623;
+}
+
+.agy-panel-label-crit {
+    color: #ff6b6b;
+}
+
+.agy-text-warn {
+    color: #f5a623;
+}
+
+.agy-text-crit {
+    color: #ff6b6b;
+}
+
+/* Popover Card Container */
+.agy-popup-container {
+    min-width: 256px;
+    padding: 13px 16px 10px 16px;
+    spacing: 10px;
+}
+
+.agy-header {
+    spacing: 7px;
+}
+
+.agy-header-icon {
+    icon-size: 15px;
+}
+
+.agy-title {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.agy-status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+}
+
+.agy-status-dot-active {
+    background-color: #4ec86b;
+}
+
+.agy-status-dot-idle {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.agy-refresh-btn {
+    padding: 4px;
+    border-radius: 99px;
+    color: rgba(255, 255, 255, 0.42);
+}
+
+.agy-refresh-btn:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* Hero Donut */
+.agy-donut-wrapper {
+    width: 118px;
+    height: 118px;
+}
+
+.agy-donut-canvas {
+    width: 118px;
+    height: 118px;
+}
+
+.agy-donut-center {
+    spacing: 1px;
+}
+
+.agy-donut-total {
+    font-size: 21px;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+    letter-spacing: -0.5px;
+    color: #ffffff;
+}
+
+.agy-donut-sub {
+    font-size: 10px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.44);
+    letter-spacing: 0.25px;
+}
+
+/* Mode Switcher (Sesión / Hoy) */
+.agy-mode-switcher {
+    background-color: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 99px;
+    padding: 2px;
+    spacing: 2px;
+}
+
+.agy-mode-btn {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 13px;
+    border-radius: 99px;
+    color: rgba(255, 255, 255, 0.48);
+}
+
+.agy-mode-btn:hover {
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.agy-mode-btn-active {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+/* Compact Metrics Strip (Tiempo de uso + Contexto usado) */
+.agy-metrics-row {
+    spacing: 8px;
+}
+
+.agy-metric-card {
+    background-color: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 8px 10px;
+    spacing: 3px;
+}
+
+.agy-metric-caption {
+    font-size: 10px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.46);
+    letter-spacing: 0.15px;
+}
+
+.agy-metric-value {
+    font-size: 15px;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.agy-metric-sub {
+    font-size: 10px;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.40);
+}
+
+.agy-mini-bar {
+    height: 4px;
+    margin: 2px 0;
+}
+
+/* Breakdown Card */
+.agy-breakdown-card {
+    background-color: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 9px 11px;
+    spacing: 6px;
+}
+
+.agy-row {
+    spacing: 8px;
+}
+
+.agy-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+}
+
+.agy-dot-input {
+    background-color: #f5a623;
+}
+
+.agy-dot-cache {
+    background-color: #3387ff;
+}
+
+.agy-dot-output {
+    background-color: #4ec86b;
+}
+
+.agy-row-label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.agy-row-val {
+    font-size: 12px;
+    font-weight: 600;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.agy-row-pct {
+    font-size: 11px;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.38);
+    min-width: 30px;
+    text-align: right;
+}
+
+/* Quota Card */
+.agy-quota-card {
+    background-color: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 9px 11px;
+    spacing: 8px;
+}
+
+.agy-quota-header {
+    spacing: 6px;
+}
+
+.agy-section-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.agy-quota-group {
+    font-size: 10px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.38);
+}
+
+.agy-quota-item {
+    spacing: 4px;
+}
+
+.agy-quota-top,
+.agy-quota-bottom {
+    spacing: 8px;
+}
+
+.agy-quota-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.agy-quota-reset {
+    font-size: 10px;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.44);
+}
+
+.agy-quota-bar {
+    height: 5px;
+    margin: 1px 0;
+}
+
+.agy-quota-used {
+    font-size: 10px;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.42);
+}
+
+.agy-quota-rem {
+    font-size: 10px;
+    font-weight: 600;
+    font-feature-settings: "tnum";
+    color: rgba(255, 255, 255, 0.86);
+}
+
+/* Divider & Minimal Footer Controls */
+.agy-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.06);
+    margin: 0;
+}
+
+.agy-footer-box {
+    spacing: 4px;
+}
+
+.agy-footer-btn {
+    padding: 3px 2px;
+    border-radius: 7px;
+}
+
+.agy-footer-btn:hover {
+    background-color: rgba(255, 255, 255, 0.045);
+}
+
+.agy-footer-row {
+    spacing: 8px;
+}
+
+.agy-footer-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.52);
+}
+
+.agy-toggle-canvas {
+    width: 28px;
+    height: 16px;
+}
+
+.agy-mini-switcher {
+    background-color: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 99px;
+    padding: 2px;
+    spacing: 1px;
+}
+
+.agy-mini-btn {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 99px;
+    color: rgba(255, 255, 255, 0.46);
+}
+
+.agy-mini-btn:hover {
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.agy-mini-btn-active {
+    background-color: rgba(255, 255, 255, 0.13);
+    color: #ffffff;
+}

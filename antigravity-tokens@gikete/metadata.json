@@ -1,0 +1,14 @@
+{
+  "uuid": "antigravity-tokens@gikete",
+  "name": "Antigravity Tokens",
+  "description": "Minimalist top-bar indicator showing live Antigravity CLI token usage, context percentage, and 5h/weekly quota.",
+  "url": "https://github.com/Gikete/antigravity-tokens-gnome",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "version": 1
+}
